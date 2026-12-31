@@ -47,7 +47,7 @@ editorialPolicy:
   statusText: "Air Freight, Packing & Customs — China · Malaysia · Singapore",
   postsPerPage: 10,
   tagNoindexMinPosts: 1,
-  repoUrl: "",
+  repoUrl: "[https://artium-atrium.com](https://artium-atrium.com)",
   navLinks: [
     { label: "Home", href: "https://artium-atrium.com" },
     { label: "Writing", href: "/posts" },
