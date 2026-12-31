@@ -2,12 +2,12 @@ import { validateSiteConfig } from "./lib/config.ts";
 
 export const siteConfig = validateSiteConfig({
   siteUrl: "https://blog.artium-atrium.com",
-  title: "Artium Atrium Blog",
+  title: "ARTIUM ATRIUM Blog",
   description:
   "Artium Atrium specializes in air freight capacity, custom protective packing, and import/export customs clearance across China, Malaysia, and Singapore for exhibitions, fine art, and special cargo.",
   author: {
-    name: "Artium Atrium",
-    role: "ARTIUM ATRIUM SDN BHD",
+    name: "ARTIUM ATRIUM",
+    role: "Logistics",
     bio: "We think and write about moving objects.",
     email: "info@artium-atrium.com",
     location: "Kuala Lumpur, Malaysia",
