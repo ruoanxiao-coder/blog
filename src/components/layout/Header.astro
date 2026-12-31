@@ -20,7 +20,7 @@ function isNavActive(href: string): boolean {
   >
   <a
       href="/"
-      class="inline-flex min-h-11 items-center gap-2 text-ink"
+      class="inline-flex min-h-11 items-center text-ink"
     >
       <img
         src="/aablog.png"
@@ -28,12 +28,7 @@ function isNavActive(href: string): boolean {
         class="h-7 w-auto shrink-0"
         data-no-lightbox="true"
       />
-      <span
-        class="logo-text"
-        style="font-family: var(--font-display); font-size: 1.2rem; font-weight: 400; letter-spacing: -0.02em;"
-      >
-        ARTIUM ATRIUM
-      </span>
+     
     </a>
     <nav aria-label="Primary navigation" class="hidden items-center gap-6 md:flex">
       {siteConfig.navLinks.map((link) => {
