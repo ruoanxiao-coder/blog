@@ -8,7 +8,7 @@ export const siteConfig = validateSiteConfig({
   author: {
     name: "Artium Atrium",
     role: "ARTIUM ATRIUM SDN BHD",
-    bio: "Official journal and insights from Artium Atrium (artium-atrium.com).",
+    bio: "We think and write about moving objects.",
     email: "info@artium-atrium.com",
     location: "Kuala Lumpur, Malaysia",
    expertise: [
