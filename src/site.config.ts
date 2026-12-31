@@ -1,88 +1,60 @@
 import { validateSiteConfig } from "./lib/config.ts";
 
 export const siteConfig = validateSiteConfig({
-  siteUrl: "https://amoeba.ashwinkumar577.workers.dev",
-  title: "Amoeba",
+  siteUrl: "https://blog.artium-atrium.com",
+  title: "Artium Atrium Blog",
   description:
-    "A warm concrete brutalist developer blog and portfolio theme built with Astro 7 and Tailwind CSS v4.",
+  "Artium Atrium specializes in air freight capacity, custom protective packing, and import/export customs clearance across China, Malaysia, and Singapore for exhibitions, fine art, and special cargo.",
   author: {
-    name: "Demo Author",
-    role: "Software Engineer",
-    bio: "Notes on systems engineering, web performance, and static-first developer tooling.",
-    email: "hello@example.com",
-    location: "Remote, UTC",
-    expertise: [
-      "Static Architecture",
-      "HTTP Caching",
-      "Web Performance",
-      "TypeScript Tooling",
-      "Design Systems",
-      "Technical SEO",
+    name: "Artium Atrium",
+    role: "ARTIUM ATRIUM SDN BHD",
+    bio: "Official journal and insights from Artium Atrium (artium-atrium.com).",
+    email: "info@artium-atrium.com",
+    location: "Kuala Lumpur, Malaysia",
+   expertise: [
+      "Air Freight Capacity",
+      "Custom Protective Packing",
+      "Customs Clearance",
+      "Fine Art Logistics",
+      "Exhibition Cargo",
+      "Special Cargo Transport",
     ],
     credentials: [
       {
-        role: "Senior Systems Engineer",
-        org: "Example Infrastructure Lab",
-        period: "2023 to Present",
-        summary:
-          "Designs edge caching policies, build pipelines, and zero-backend documentation platforms.",
+        role: "Air Freight Capacity",
+        org: "China · Malaysia · Singapore",
+        period: "Core Service",
+        summary: "Dedicated air freight routing and capacity planning for exhibitions, fine art, and time-critical special cargo.",
       },
       {
-        role: "Frontend Platform Engineer",
-        org: "Northwind Web Tools",
-        period: "2020 to 2023",
-        summary:
-          "Led design-system architecture, Core Web Vitals remediation, and accessibility audits.",
+        role: "Custom Protective Packing",
+        org: "Fine Art & Special Cargo",
+        period: "Core Service",
+        summary: "Tailored crating and shock-absorbent protective packing engineered for fragile artworks and exhibition installations.",
       },
       {
-        role: "Open-Source Maintainer",
-        org: "Community Projects",
-        period: "2018 to Present",
-        summary:
-          "Publishes minimal TypeScript libraries, Markdown analyzers, and static theme templates.",
+        role: "Import & Export Customs Clearance",
+        org: "Cross-Border Compliance",
+        period: "Core Service",
+        summary: "End-to-end documentation, temporary import/export permits, and customs clearance across China, Malaysia, and Singapore.",
       },
     ],
-    editorialPolicy:
-      "Every technical note is written from direct implementation work and checked against current official documentation and local builds. Corrections and substantive updates are tracked explicitly with publication and updated dates.",
+editorialPolicy:
+      "Every article is based on practical logistics operations, cross-border customs regulations, and direct handling experience across China, Malaysia, and Singapore.",
   },
   locale: "en-US",
   language: "en",
-  statusText: "Available for technical writing & open-source collaboration",
+  statusText: "Air Freight, Packing & Customs — China · Malaysia · Singapore",
   postsPerPage: 10,
   tagNoindexMinPosts: 1,
-  repoUrl: "https://github.com/Aashwin-Kumar/amoeba",
+  repoUrl: " ",
   navLinks: [
+    { label: "Home", href: "https://artium-atrium.com" },
     { label: "Writing", href: "/posts" },
     { label: "Projects", href: "/projects" },
     { label: "About", href: "/about" },
   ],
-  socialLinks: [
-    {
-      label: "GitHub",
-      url: "https://github.com/Aashwin-Kumar",
-      icon: "github",
-    },
-    {
-      label: "X",
-      url: "https://x.com/example",
-      icon: "x",
-    },
-    {
-      label: "LinkedIn",
-      url: "https://www.linkedin.com/in/example",
-      icon: "linkedin",
-    },
-    {
-      label: "Facebook",
-      url: "https://www.facebook.com/example",
-      icon: "facebook",
-    },
-    {
-      label: "Threads",
-      url: "https://www.threads.net/@example",
-      icon: "threads",
-    },
-  ],
+ socialLinks: [],
   features: {
     enableGiscus: false,
     enableLightbox: true,
