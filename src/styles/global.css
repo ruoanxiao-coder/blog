@@ -8,17 +8,17 @@
 @import "tailwindcss";
 
 @theme {
-  /* Core Palette - Warm Concrete Brutalist (Single Light Theme) */
-  --color-canvas: #f5f3ee;
-  --color-surface: #eae6df;
-  --color-surface-header: #e2ddd4;
-  --color-grid: #ccc7bc;
-  --color-grid-strong: #1f1e1c;
-  --color-ink: #1f1e1c;
-  --color-muted: #52504a;
-  --color-signal: #b91c1c;
-  --color-signal-raw: #ff1a10;
-  --color-diff-add: #2d5a3d;
+  /* Core Palette - Minimal Monochrome (Black / White / Gray) */
+  --color-canvas: #ffffff;
+  --color-surface: #f4f4f5;
+  --color-surface-header: #e4e4e7;
+  --color-grid: #d4d4d8;
+  --color-grid-strong: #18181b;
+  --color-ink: #111111;
+  --color-muted: #52525b;
+  --color-signal: #111111;
+  --color-signal-raw: #000000;
+  --color-diff-add: #27272a;
   --color-on-signal: #ffffff;
 
   /* Typography */
